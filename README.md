@@ -2,8 +2,6 @@
 
 Esta página permite preencher informações sobre rotina, uso de telas, cafeína e ambiente de descanso. Ao enviar o formulário, o JavaScript transforma os valores preenchidos em um JSON e solicita à API uma classificação estimada.
 
-O projeto é uma demonstração acadêmica baseada em dados simulados. As categorias exibidas não são diagnóstico nem orientação médica.
-
 ## Como funciona o formulário
 
 1. Abra `index.html` em um navegador.
